@@ -11,4 +11,7 @@ My personal c cross compiler install script for 32 bit os development. Following
 
 ## installing
 
-a dead simple `bash install.sh`
+```bash
+git clone https://github.com/MichaelNovotny10/c-cross-compiler.git
+bash install.sh
+```
