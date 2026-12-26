@@ -1,0 +1,9 @@
+binutils-2.47/
+binutils-2.47.tar.gz
+build-binutils/
+build-gcc/
+build-gdb/
+gcc-16.2.0/
+gcc-16.2.0.tar.gz
+gdb-18.1/
+gdb-18.1.tar.gz
